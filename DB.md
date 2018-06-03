@@ -5,7 +5,7 @@ smap_coding_challenge=> \d consumption_consumption
 -------------+--------------------------+-----------+----------+-----------------------------------------------------
  id          | integer                  |           | not null | nextval('consumption_consumption_id_seq'::regclass)
  datetime    | timestamp with time zone |           | not null |
- consumption | numeric(6,2)             |           | not null |
+ consumption | numeric(6,2)             |           |          |
  user_id     | integer                  |           | not null |
 ```
 
