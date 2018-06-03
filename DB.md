@@ -8,3 +8,13 @@ smap_coding_challenge=> \d consumption_consumption
  consumption | numeric(6,2)             |           | not null |
  user_id     | integer                  |           | not null |
 ```
+
+```
+smap_coding_challenge=> \d consumption_user;
+                Table "public.consumption_user"
+ Column |         Type         | Collation | Nullable | Default
+--------+----------------------+-----------+----------+---------
+ id     | integer              |           | not null |
+ area   | character varying(4) |           | not null |
+ tariff | character varying(4) |           | not null |
+```
